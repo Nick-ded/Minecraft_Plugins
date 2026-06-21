@@ -1,0 +1,29 @@
+name: Cobbleverse
+version: 1.0-SNAPSHOT
+main: com.cobbleverse.CobbleversePlugin
+api-version: '1.20'
+authors: [YourName]
+description: A Pokémon-inspired Paper MMO plugin foundation.
+commands:
+  cobbleverse:
+    description: Base command for Cobbleverse.
+    usage: /<command> help
+    aliases: [cb]
+  starter:
+    description: Choose a starter Pokémon.
+    usage: /starter <fire|water|grass>
+  gym:
+    description: Manage gym-related actions.
+    usage: /gym <info|join|leave>
+  battle:
+    description: Start or manage battle actions.
+    usage: /battle <start|stop>
+  craft:
+    description: Open custom crafting menus or actions.
+    usage: /craft <item|list>
+  mega:
+    description: Manage mega evolution actions.
+    usage: /mega <evolve|info>
+  region:
+    description: View region information.
+    usage: /region <info|list>
