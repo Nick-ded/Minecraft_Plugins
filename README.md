@@ -1,6 +1,6 @@
-# Cobbleverse
+# Cobblevorse
 
-Cobbleverse is a Java Edition Minecraft plugin project built for Paper servers. It is designed around a Pokémon-inspired MMO experience with starter selection, gym progression, custom items, battle progression, and future region expansion.
+Cobblevorse is a Java Edition Minecraft plugin project built for Paper servers. It is designed around a Pokémon-inspired MMO experience with starter selection, gym progression, custom items, battle progression, and future region expansion.
 
 ## Project goal
 This repository is being developed as a foundation for a custom Minecraft gameplay mode that focuses on:
