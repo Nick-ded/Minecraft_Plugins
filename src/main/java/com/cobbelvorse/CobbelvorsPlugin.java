@@ -1,4 +1,4 @@
-package com.cobbleverse;
+package com.cobbelvorse;
 
 import java.util.Arrays;
 import java.util.HashMap;
@@ -13,7 +13,7 @@ import org.bukkit.entity.Player;
 import org.bukkit.inventory.ItemStack;
 import org.bukkit.plugin.java.JavaPlugin;
 
-public final class CobbleversePlugin extends JavaPlugin implements CommandExecutor {
+public final class CobbelvorsPlugin extends JavaPlugin implements CommandExecutor {
 
     private final Map<UUID, String> starterChoices = new HashMap<>();
     private final Map<UUID, Integer> playerLevels = new HashMap<>();
@@ -22,8 +22,8 @@ public final class CobbleversePlugin extends JavaPlugin implements CommandExecut
 
     @Override
     public void onEnable() {
-        getLogger().info("Cobbleverse plugin enabled.");
-        getCommand("cobbleverse").setExecutor(this);
+        getLogger().info("Cobbelvorse plugin enabled.");
+        getCommand("cobbelvorse").setExecutor(this);
     }
 
     private void giveStarterReward(Player player, String starter) {
@@ -41,7 +41,7 @@ public final class CobbleversePlugin extends JavaPlugin implements CommandExecut
 
     @Override
     public void onDisable() {
-        getLogger().info("Cobbleverse plugin disabled.");
+        getLogger().info("Cobbelvorse plugin disabled.");
     }
 
     @Override
@@ -71,21 +71,21 @@ public final class CobbleversePlugin extends JavaPlugin implements CommandExecut
             return true;
         }
 
-        player.sendMessage(ChatColor.RED + "Unknown command. Use /cobbleverse help.");
+        player.sendMessage(ChatColor.RED + "Unknown command. Use /cobbelvorse help.");
         return true;
     }
 
     private void sendHelp(Player player) {
-        player.sendMessage(ChatColor.GREEN + "Cobbleverse commands:");
-        player.sendMessage(ChatColor.YELLOW + "/cobbleverse help" + ChatColor.WHITE + " - show this help");
-        player.sendMessage(ChatColor.YELLOW + "/cobbleverse starter <fire|water|grass>" + ChatColor.WHITE + " - choose your starter");
-        player.sendMessage(ChatColor.YELLOW + "/cobbleverse status" + ChatColor.WHITE + " - check your current progress");
-        player.sendMessage(ChatColor.YELLOW + "/cobbleverse battle" + ChatColor.WHITE + " - start a simple battle test");
+        player.sendMessage(ChatColor.GREEN + "Cobbelvorse commands:");
+        player.sendMessage(ChatColor.YELLOW + "/cobbelvorse help" + ChatColor.WHITE + " - show this help");
+        player.sendMessage(ChatColor.YELLOW + "/cobbelvorse starter <fire|water|grass>" + ChatColor.WHITE + " - choose your starter");
+        player.sendMessage(ChatColor.YELLOW + "/cobbelvorse status" + ChatColor.WHITE + " - check your current progress");
+        player.sendMessage(ChatColor.YELLOW + "/cobbelvorse battle" + ChatColor.WHITE + " - start a simple battle test");
     }
 
     private void handleStarterCommand(Player player, String[] args) {
         if (args.length < 2) {
-            player.sendMessage(ChatColor.RED + "Usage: /cobbleverse starter <fire|water|grass>");
+            player.sendMessage(ChatColor.RED + "Usage: /cobbelvorse starter <fire|water|grass>");
             return;
         }
 
@@ -110,7 +110,7 @@ public final class CobbleversePlugin extends JavaPlugin implements CommandExecut
         int exp = playerExp.getOrDefault(id, 0);
         String starter = starterChoices.getOrDefault(id, "none");
 
-        player.sendMessage(ChatColor.GREEN + "Cobbleverse status:");
+        player.sendMessage(ChatColor.GREEN + "Cobbelvorse status:");
         player.sendMessage(ChatColor.YELLOW + "Starter: " + ChatColor.WHITE + starter);
         player.sendMessage(ChatColor.YELLOW + "Level: " + ChatColor.WHITE + level);
         player.sendMessage(ChatColor.YELLOW + "EXP: " + ChatColor.WHITE + exp);

@@ -1,8 +1,8 @@
-package com.cobbleverse.commands;
+package com.cobbelvorse.commands;
 
 public class CommandRegistrar {
     public static final String[] COMMANDS = {
-            "cobbleverse",
+            "cobbelvorse",
             "starter",
             "gym",
             "battle",

@@ -1,16 +1,16 @@
-name: Cobbleverse
+name: Cobbelvorse
 version: 1.0-SNAPSHOT
-main: com.cobbleverse.CobbleversePlugin
+main: com.cobbelvorse.CobbelvorsPlugin
 api-version: '1.20'
 authors: [YourName]
-description: A Pokémon-inspired Paper MMO plugin foundation.
+description: A creature-battling Paper MMO plugin.
 commands:
-  cobbleverse:
-    description: Base command for Cobbleverse.
+  cobbelvorse:
+    description: Base command for Cobbelvorse.
     usage: /<command> help
-    aliases: [cb]
+    aliases: [cv]
   starter:
-    description: Choose a starter Pokémon.
+    description: Choose a starter creature.
     usage: /starter <fire|water|grass>
   gym:
     description: Manage gym-related actions.
